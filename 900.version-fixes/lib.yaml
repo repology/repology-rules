@@ -364,6 +364,7 @@
 - { name: libsodium,                   verpat: ".*20[0-9]{6}",                             snapshot: true }
 - { name: libsoil,                     verpat: ".*20[0-9]{6}",                             snapshot: true }
 - { name: libsoup,                     verpat: "[0-9]+\\.[0-9]*[13579]\\..*",              devel: true }
+- { name: libspatialaudio,             verge: "3",                   ruleset: fedora,      incorrect: true }
 - { name: libspatialite,               verpat: ".*\\.99\\..*",                             incorrect: true } # macports garbage
 - { name: libspatialite,                                             ruleset: macports,    untrusted: true } # accused of fake 4.99.0
 - { name: libspatialite,               ver: "4.4.0rc1",              ruleset: debuntu,     incorrect: true }
