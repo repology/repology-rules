@@ -125,19 +125,12 @@
 - { setname: python:pep8-naming,       name: [flake-pep8-naming,pep8-naming,python:flake8-pep8-naming] }
 - { setname: python:phply,             name: phply }
 - { setname: python:pikepdf,           name: pikepdf } # has CVE
-- { setname: python:pillow,            name: pillow } # has CVE
-- { setname: python:pillow,            name: python:pillow6 }
-- { setname: python:pillowfight,       name: pillowfight }
 - { setname: python:pmw,               name: python:pmw2 }
 - { setname: python:polyline,          name: polyline }
 - { setname: python:pre-commit,        name: pre-commit }
 - { setname: python:prompt-toolkit,    name: [python:prompt-toolkit-doc,python:prompt-toolkit-gns3], addflavor: true }
 - { setname: python:prompt-toolkit,    name: [prompt-toolkit,prompt-toolkit1] }
 - { setname: python:protobuf,          name: protobuf-python }
-- { setname: python:psycopg,           name: python:psycopg1 }
-- { setname: python:psycopg,           name: psycopg }
-- { setname: python:psycopg2,          name: python:psycopg2-binary, addflavor: true }
-- { setname: python:psycopg2,          name: python:psycopg2.6 }
 - { setname: python:pwntools,          name: pwntools }
 - { setname: python:py-bcrypt,         name: py-bcrypt }
 - { setname: python:py-cpuinfo,        name: python:cpuinfo }
@@ -159,12 +152,7 @@
 - { setname: python:pycassa,           name: pycassa }
 - { setname: python:pycha,             name: pycha }
 - { setname: python:pychart,           name: pychart }
-- { setname: python:pycollada,         name: [pycollada,python:collada] }
-- { setname: python:pycrypto,          name: pycrypto }
 - { setname: python:pyexcelerator,     name: pyexcelerator }
-- { setname: python:pyexiv2,           name: pyexiv2 }
-- { setname: python:pyfiglet,          name: pyfiglet }
-- { setname: python:pyfltk,            name: [pyfltk, python:fltk] }
 - { setname: python:pyftpdlib,         name: python:pyftpdlib-docs, addflavor: true }
 - { setname: python:pyfxa,             name: python:fxa }
 - { setname: python:pygame,            name: [pygame,python:game] }
@@ -177,8 +165,6 @@
 - { setname: python:pygraphviz,        name: pygraphviz }
 - { setname: python:pygtk,             name: [python:gtk,python:gtk2,python:pygtk,python:pygtk2,pygtk,pygtk2,pygtk2.0] }
 - { setname: python:pygtkspellcheck,   name: python:gtkspellcheck }
-- { setname: python:pyhamcrest,        name: python:hamcrest }
-- { setname: python:pyisbn,            name: python:isbn }
 - { setname: python:pylint,            name: [pylint-gui,pylint-py27,pylint3,pylint3-gui] }
 - { setname: python:pylint,            name: pylint }
 - { setname: python:pylint-celery,     name: pylint-celery }
@@ -192,7 +178,6 @@
 - { setname: python:pyopenssl,         name: [python:openssl, pyopenssl] } # has CVE
 - { setname: python:pypdf2,            name: [pypdf2, python:pdf2] } # vuln
 - { setname: python:pyprind,           name: pyprind }
-- { setname: python:pypubsub,          name: python:pypubsub3.3.0 }
 - { setname: python:pyqt,              name: pyqt }
 - { setname: python:pyqt-builder,      name: pyqt-builder }
 - { setname: python:pyqt4,             name: pyqt4 }
@@ -327,6 +312,8 @@
 - { setname: python:jaraco.stream,     name: python:jaraco-stream }
 - { setname: python:jaraco.text,       name: python:jaraco-text }
 - { setname: python:jaraco.util,       name: python:jaraco-util }
+- { setname: python:psycopg2,          name: python:psycopg2-binary, addflavor: binary }
+- { setname: python:psycopg2,          name: python:psycopg2.6, outdated: true }
 - { setname: python:pycodestyle,       name: pycodestyle } # contains cli utility
 - { setname: python:pydocstyle,        name: pydocstyle } # contains cli utility
 - { setname: python:pyglet,            name: python:pyglet1 }

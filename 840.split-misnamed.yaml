@@ -283,21 +283,32 @@
 - { addflag: misnamed, name: perl:xml-namespace-support }
 - { addflag: misnamed, name: pfetch,         wwwpart: pfetch-rs }
 - { addflag: misnamed, name: pgsql:pg-libversion }
+- { addflag: misnamed, name: pillow, vulnerable: true } # python module, has CVE
+- { addflag: misnamed, name: pillowfight } # either libpillowfight or python module
 - { addflag: misnamed, name: pkg-config,     wwwpart: files.pythonhosted.org }
 - { addflag: misnamed, name: pommed,         wwwpart: pommed-light }
 - { addflag: misnamed, name: procinfo,       wwwpart: procinfo-ng }
 - { addflag: misnamed, name: proton-vpn } # proton-vpn-gtk-app, proton-vpn-cli win/ios/andrpoir app or third party project
 - { addflag: misnamed, name: protonvpn } # same
 - { addflag: misnamed, name: proxychains,    wwwpart: proxychains-ng }
+- { addflag: misnamed, name: psycopg } # python module
 - { addflag: misnamed, name: psycopg2 } # python module
+- { addflag: misnamed, name: psycopg3 } # python module, also differently named
 - { addflag: misnamed, name: public-suffix }
 - { addflag: misnamed, name: py-ubjson } # python module
 - { addflag: misnamed, name: pyasyncore } # python module
+- { addflag: misnamed, name: pycollada } # python module
+- { addflag: misnamed, name: pycrypto, vulnerable: true } # python module, has CVE
+- { addflag: misnamed, name: pycryptodome, vulnerable: true } # python module, has CVE
+- { addflag: misnamed, name: pycryptodomex, vulnerable: true } # python module, has CVE
 - { addflag: misnamed, name: pycups } # python module
 - { addflag: misnamed, name: pydantic } # python module
 - { addflag: misnamed, name: pydantic-core } # python module
 - { addflag: misnamed, name: pydantic-settings } # python module
 - { addflag: misnamed, name: pydbus } # either python module or dbus-python
+- { addflag: misnamed, name: pyexiv2 } # python module
+- { addflag: misnamed, name: pyfiglet } # python module
+- { addflag: misnamed, name: pyfltk } # python module
 - { addflag: misnamed, name: pygdbmi } # python module
 - { addflag: misnamed, name: pyglet } # python module
 - { addflag: misnamed, name: pyinotify } # python module
@@ -378,6 +389,8 @@
 - { addflag: misnamed, name: python:cloudkittyclient } # python-cloudkittyclient
 - { addflag: misnamed, name: python:cmake, ruleset: ravenports }
 - { addflag: misnamed, name: python:codestyle, wwwpart: pycodestyle }
+- { addflag: misnamed, name: python:collada } # pycollada
+- { addflag: misnamed, name: python:crypto, noruleset: pypi } # pycrypto
 - { addflag: misnamed, name: python:cryptodome } # pycryptodome
 - { addflag: misnamed, name: python:cryptodome-test-vectors } # pycryptodome-test-vectors
 - { addflag: misnamed, name: python:cryptodomex } # pycryptodomex
@@ -436,6 +449,7 @@
 - { addflag: misnamed, name: python:gnssutils } # pygnssutils
 - { addflag: misnamed, name: python:googlesearch } # googlesearch-python, google
 - { addflag: misnamed, name: python:gvm }
+- { addflag: misnamed, name: python:hamcrest } # pyhamcrest
 - { addflag: misnamed, name: python:hanko } # pyhanko
 - { addflag: misnamed, name: python:hanko-certvalidator } # pyhanko-certvalidator
 - { addflag: misnamed, name: python:heatclient }
@@ -547,6 +561,7 @@
 - { addflag: misnamed, name: python:perf } # pyperf
 - { addflag: misnamed, name: python:periphery } # python-periphery
 - { addflag: misnamed, name: python:pil } # pillow
+- { addflag: misnamed, name: python:pillowfight, wwwpart: libpillowfight }
 - { addflag: misnamed, name: python:plum } # plum-py
 - { addflag: misnamed, name: python:policyd-spf } # pypolicyd-spf
 - { addflag: misnamed, name: python:poppler } # python-poppler or pypoppler
@@ -558,7 +573,9 @@
 - { addflag: misnamed, name: python:project-api } # pyproject-api
 - { addflag: misnamed, name: python:project-metadata } # pyproject-metadata
 - { addflag: misnamed, name: python:pskc }
+- { addflag: misnamed, name: python:psycopg, releq: "2" } # psycopg2
 - { addflag: misnamed, name: python:publicsuffix-list }
+- { addflag: misnamed, name: python:pubsub, noruleset: pypi } # pypubsub
 - { addflag: misnamed, name: python:pugjs } # pypugjs
 - { addflag: misnamed, name: python:pyhimitsu } # py-himitsu
 - { addflag: misnamed, name: python:python-application, wwwpart: python3-application }
