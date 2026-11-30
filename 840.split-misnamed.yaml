@@ -143,6 +143,8 @@
 - { addflag: misnamed, name: django-widget-tweaks } # python module
 - { addflag: misnamed, name: django-xmlrpc } # python module
 - { addflag: misnamed, name: django-yarnpkg } # python module
+- { addflag: misnamed, name: dnspython } # python module
+- { addflag: misnamed, name: dnspython3 } # python module
 - { addflag: misnamed, name: docker-engine } # moby
 - { addflag: misnamed, name: docopt } # either docopt.cpp or python:docopt
 - { addflag: misnamed, name: dracula-theme } # unspecific (there are hundreds of dracula themes for different software https://github.com/dracula/)
@@ -306,6 +308,7 @@
 - { addflag: misnamed, name: pydantic-core } # python module
 - { addflag: misnamed, name: pydantic-settings } # python module
 - { addflag: misnamed, name: pydbus } # either python module or dbus-python
+- { addflag: misnamed, name: pydns } # python module
 - { addflag: misnamed, name: pyexiv2 } # python module
 - { addflag: misnamed, name: pyfiglet } # python module
 - { addflag: misnamed, name: pyfltk } # python module
@@ -410,6 +413,7 @@
 - { addflag: misnamed, name: python:digitalocean }
 - { addflag: misnamed, name: python:djvulibre } # python-djvulibre of djvulibre-python
 - { addflag: misnamed, name: python:dkim } # dkimpy
+- { addflag: misnamed, name: python:dns, noruleset: pypi } # pydns or dns-python
 - { addflag: misnamed, name: python:docs-theme }
 - { addflag: misnamed, name: python:docstyle }
 - { addflag: misnamed, name: python:docx, noruleset: pypi, wwwpart: python-docx, vulnerable: true }
