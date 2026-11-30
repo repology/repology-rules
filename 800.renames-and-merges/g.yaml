@@ -300,6 +300,7 @@
 - { setname: gnome-chess,              name: gnome-games-chess }
 - { setname: gnome-console,            name: kgx } # former name
 - { setname: gnome-control-center,     name: control-center }
+- { setname: gnome-control-center,     name: gnome-keybindings, addflavor: true }
 - { setname: gnome-desktop,            name: python:pygnome-desktop, addflavor: python }
 - { setname: gnome-desktop,            name: [libgnome-desktop, gnome-desktop2, gnome-desktop3, compat-gnome-desktop38, compat-gnome-desktop314, gnome-desktop4] }
 - { setname: gnome-desktop,            name: gnome-desktop-reference, addflavor: reference }
