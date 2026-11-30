@@ -231,7 +231,8 @@
 - { setname: osu,                      name: [osu-lazer, osulazer] }
 - { setname: otb,                      name: [orfeo-toolbox,orfeotoolbox,otb-legacy] }
 - { setname: otrs,                     name: otrs2 }
-- { setname: ots,                      name: [opentype-sanitizer, otsanitizer, khaledhosny-ots] }
+- { setname: ots,                      name: [opentype-sanitizer, otsanitizer, khaledhosny-ots] } # split in 850
+- { setname: ots,                      name: libots } # split in 850
 - { setname: otter-browser,            name: otterbrowser }
 - { setname: ouch,                     name: rust:$0 }
 - { setname: owfs,                     name: libow }
