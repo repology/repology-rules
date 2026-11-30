@@ -14,7 +14,7 @@
 - { setname: nanopass-framework-scheme, name: nanopass-scheme }
 - { setname: narcissu2,                name: narcissu2-en, addflavor: true }
 - { setname: nastran-95,               name: nastran }
-- { setname: nautilus,                 name: nautilus-typeahead, addflavor: true }
+- { setname: nautilus,                 name: [nautilus-typeahead, libnautilus-extension], addflavor: true }
 - { setname: nautilus,                 name: nautilus-legacy }
 - { setname: nautilus-open-any-terminal, name: python:$0 }
 - { setname: navi,                     name: rust:$0 }
