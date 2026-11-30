@@ -358,7 +358,7 @@
 - { addflag: misnamed, name: python:binary-memcached }
 - { addflag: misnamed, name: python:blazarclient } # python-blazarclient
 - { addflag: misnamed, name: python:boost, wwwpart: boost.org }
-- { addflag: misnamed, name: python:bs4 } # package to prevent name squatting, incorrect as package name; correct name is beautifulsoup4
+- { addflag: misnamed, name: python:bs4, noruleset: pypi } # package to prevent name squatting, incorrect as package name; correct name is beautifulsoup4
 - { addflag: misnamed, name: python:btchip } # btchip-python
 - { addflag: misnamed, name: python:bugz } # either python:pybugz (by its pyproject.toml and thus potential pypi name), pybugz (prefix absence is ok since it's an application), or bugz (by executable name)
 - { addflag: misnamed, name: python:calamine } # python-calamine
