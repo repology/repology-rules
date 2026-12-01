@@ -333,6 +333,7 @@ schema = Schema(
         'noflag': Any(*flags, [Any(*flags)]),
         'is_p_is_patch': bool,
         'hasbranch': bool,
+        'nowww': True,
 
         'setname': str,
         'setver': str,

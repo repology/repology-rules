@@ -328,9 +328,9 @@ post-releases with a given prefix; e.g. `releq: "1.0"` would match
 
 #### wwwpat
 
-Matches the package homepage against a regular expression. Note that
-unlike namepat and verpat, a partial match is allowed here.
-Also note that dots should be escaped with double slash,
+Matches the package upstream homepage or download urls against a regular
+expression. Note that unlike namepat and verpat, a partial match is
+allowed here. Also note that dots should be escaped with double slash,
 as `.` means "any character" in regular expressions.
 
 ```yaml
@@ -339,14 +339,22 @@ as `.` means "any character" in regular expressions.
 
 #### wwwpart
 
-Matches when a package homepage contains given substring. This
-is usually more practical than **wwwpat** as in most cases you
-just need to match an URL part and don't need complex patterns,
-and you don't need to worry about escaping here. Matching is
-case-insensitive.
+Matches when a package upstream homepage or download urls contains given
+substring. This is usually more practical than **wwwpat** as in most cases
+you just need to match an URL part and don't need complex patterns, and
+you don't need to worry about escaping here. Matching is case-insensitive.
 
 ```yaml
 - { name: firefox, wwwpart: "mozilla.org", ... }
+```
+
+#### nowww
+
+Matches when a package does not define upstream homepage or download
+urls.
+
+```yaml
+- { name: firefox, nowww: true, ... }
 ```
 
 #### sourceforge
