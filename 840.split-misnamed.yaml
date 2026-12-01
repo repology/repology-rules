@@ -302,6 +302,7 @@
 - { addflag: misnamed, name: psycopg3 } # python module, also differently named
 - { addflag: misnamed, name: public-suffix }
 - { addflag: misnamed, name: py-ubjson } # python module
+- { addflag: misnamed, name: py3dns } # python module
 - { addflag: misnamed, name: pyasyncore } # python module
 - { addflag: misnamed, name: pycollada } # python module
 - { addflag: misnamed, name: pycrypto, vulnerable: true } # python module, has CVE
@@ -588,6 +589,7 @@
 - { addflag: misnamed, name: python:publicsuffix-list }
 - { addflag: misnamed, name: python:pubsub, noruleset: pypi } # pypubsub
 - { addflag: misnamed, name: python:pugjs } # pypugjs
+- { addflag: misnamed, name: python:pydns, wwwpart: py3dns }
 - { addflag: misnamed, name: python:pyhimitsu } # py-himitsu
 - { addflag: misnamed, name: python:python-application, wwwpart: python3-application }
 - { addflag: misnamed, name: python:python-bidi, wwwpart: bidict }
