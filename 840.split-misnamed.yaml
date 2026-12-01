@@ -26,6 +26,7 @@
 - { addflag: misnamed, name: cherrypy } # python module
 - { addflag: misnamed, name: cherrypy3 } # python module (also named cherrypy)
 - { addflag: misnamed, name: colorama } # python module
+- { addflag: misnamed, name: colorful, wwwpart: timofurrer } # python module
 - { addflag: misnamed, name: constantly } # python module
 - { addflag: misnamed, name: cppheaderparser } # python module
 - { addflag: misnamed, name: cryptography } # python module
@@ -228,6 +229,7 @@
 - { addflag: misnamed, name: gitpython } # python module
 - { addflag: misnamed, name: glm,            wwwpart: xqsit94 }
 - { addflag: misnamed, name: haskell:bin,    wwwpart: haskell.org/ghc/ }
+- { addflag: misnamed, name: httpx, wwwpart: python-httpx } # python module
 - { addflag: misnamed, name: input-utils,    wwwpart: linuxconsoletools }
 - { addflag: misnamed, name: intel-hybrid-driver, wwwpart: intel-vaapi-driver }
 - { addflag: misnamed, name: ipa } # either freeipa or perl:prima-ipa
@@ -399,6 +401,7 @@
 - { addflag: misnamed, name: python:cmake, ruleset: ravenports }
 - { addflag: misnamed, name: python:codestyle, wwwpart: pycodestyle }
 - { addflag: misnamed, name: python:collada } # pycollada
+- { addflag: misnamed, name: python:colour, wwwpart: colour-science } # colour-science
 - { addflag: misnamed, name: python:crypto, noruleset: pypi } # pycrypto
 - { addflag: misnamed, name: python:cryptodome } # pycryptodome
 - { addflag: misnamed, name: python:cryptodome-test-vectors } # pycryptodome-test-vectors
@@ -433,6 +436,7 @@
 - { addflag: misnamed, name: python:elftools } # pyelftools
 - { addflag: misnamed, name: python:enchant, noruleset: pypi } # all packages are in fact pyenchant
 - { addflag: misnamed, name: python:engineio }
+- { addflag: misnamed, name: python:enum, wwwpart: enum34} # enum34
 - { addflag: misnamed, name: python:epsg } # pyepsg or python-epsg
 - { addflag: misnamed, name: python:erfa } # pyerfa
 - { addflag: misnamed, name: python:espeak } # espeak-py, python-espeak
@@ -441,11 +445,16 @@
 - { addflag: misnamed, name: python:execjs } # pyexecjs
 - { addflag: misnamed, name: python:exif,    wwwpart: exif-py }
 - { addflag: misnamed, name: python:exiv2, wwwpart: py3exiv2 } # py3exiv2
+- { addflag: misnamed, name: python:exiv2, wwwpart: pyexiv2 } # pyexiv2
+- { addflag: misnamed, name: python:exiv2, nowww: true } # pyexiv2
 - { addflag: misnamed, name: python:fakefs } # pyfakefs
 - { addflag: misnamed, name: python:flakes } # pyflakes
 - { addflag: misnamed, name: python:fontconfig, wwwpart: python-fontconfig } # python-fontconfig
 - { addflag: misnamed, name: python:freezerclient } # python-freezerclient
 - { addflag: misnamed, name: python:ftpdlib } # pyftpdlib
+- { addflag: misnamed, name: python:fuse, wwwpart: [pypi.org/project/fuse-python, pypi.org/project/fuse_python, github.com/libfuse/python-fuse, sourceforge.net/projects/fuse] } # fuse-python
+- { addflag: misnamed, name: python:fuse, wwwpart: fusepy } # fusepy }
+- { addflag: misnamed, name: python:fuse, nowww: true } # fusepy or fuse-python
 - { addflag: misnamed, name: python:fuse3 } # pyfuse3
 - { addflag: misnamed, name: python:gammu }
 - { addflag: misnamed, name: python:gbinder-python }
@@ -458,6 +467,7 @@
 - { addflag: misnamed, name: python:git } # gitpython
 - { addflag: misnamed, name: python:git2 } # pygit2
 - { addflag: misnamed, name: python:glanceclient }
+- { addflag: misnamed, name: python:gmpy, verge: "2" } # gmpy2
 - { addflag: misnamed, name: python:gnssutils } # pygnssutils
 - { addflag: misnamed, name: python:googlesearch } # googlesearch-python, google
 - { addflag: misnamed, name: python:gvm }

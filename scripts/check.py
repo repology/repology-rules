@@ -461,7 +461,7 @@ def validate_value(key, val):
         raise BadRuleValue('{0} is not a pattern but contains pattern characters, perhaps you\'ve meant to use {0}pat?'.format(key))
     if key == 'verpat' and re.fullmatch('[0-9]+(\\.[0-9]+)+', val):
         raise BadRuleValue('verpat contains literal versions, perhaps you\'ve meant to use ver?')
-    if key in ['wwwpat', 'wwwpart', 'wwwprefix'] and ('sourceforge' in val or 'sf.net' in val):
+    if key in ['wwwpat', 'wwwpart', 'wwwprefix'] and ('sourceforge' in val or 'sf.net' in val) and not ('fuse' in val):  # exception as we anti-patch against redirecting sourceforge url
         raise BadRuleValue('use sourceforge instead of wwwpat/wwwpart/wwwprefix')
     if key == 'sourceforge' and ('.' in val or '/' in val):
         raise BadRuleValue('sourceforge expects project name, not url')
