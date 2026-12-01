@@ -75,7 +75,7 @@
 - { setname: python:python-gnupg,      name: python:gnupg, verlt: "1" }
 - { setname: python:python-gnupg,      name: python:gnupg, wwwpart: [gnupg.readthedocs.io,pythonhosted.org/python-gnupg,vinay.sajip/python-gnupg] }
 - { setname: python:python-nss,        name: python:nss, wwwpart: [security/python-nss,pki/python-nss,pypi.org/project/python-nss,Python_binding_for_NSS] } # XXX: problem
-- { setname: python:python-wifi,       name: python:wifi, ruleset: [pclinuxos, maemo] }
+- { setname: python:python-wifi,       name: python:wifi, ruleset: [pclinuxos] }
 - { setname: python:python-wifi,       name: python:wifi, wwwpart: [python-wifi,pythonwifi] }
 - { setname: python:pyxdg,             name: python:xdg, verpat: "0\\..*" } # XXX: problem
 - { setname: python:wxpython,          name: python:wxpython-common, ruleset: freebsd }

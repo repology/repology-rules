@@ -168,7 +168,6 @@ rulesets = families + [
     'kaos_build',
     'kde_neon',
     'liguros',
-    'maemo',
     'macosx',
     'macosxbins',
     'manjaro',
