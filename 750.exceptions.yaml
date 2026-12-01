@@ -49,7 +49,6 @@
 - { setname: perl:html-formatter,      name: perl:html-format } # XXX: problem
 - { setname: perl:timedate,            name: perl:time-date, wwwpart: timedate } # T2
 - { setname: perl:xml-libxml,          name: perl:libxml, ruleset: t2 } # T2
-- { setname: procps-ng,                name: procps, wwwpart: procps-ng }
 - { setname: puppet-agent,             name: puppet, ruleset: scoop }
 - { setname: pyrad,                    name: python:pyrad, wwwpart: dereneaton.com }
 - { setname: python:albatross,         name: albatross, ver: "1.36" } # old debian and ubuntu weirdnes
@@ -72,7 +71,6 @@
 - { setname: python:markdown,          name: python:markdown2, ruleset: parabola }
 - { setname: python:progress,          name: progress, wwwpart: verigak }
 - { setname: python:progressbar2,      name: python:progressbar, wwwpart: wolph }
-- { setname: python:psycopg2,          name: python:psycopg, verpat: "2\\..*" }
 - { setname: python:py-bcrypt,         name: python:bcrypt, wwwpart: py-bcrypt }
 - { setname: python:py-restclient,     name: python:restclient, wwwpart: py-restclient }
 - { setname: python:py3dns,            name: python:pydns, verge: "3.0.0" }
