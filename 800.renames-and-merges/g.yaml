@@ -67,6 +67,7 @@
 - { setname: gdlmm,                    namepat: "(?:lib)?gdlmm[0-9.-]*" }
 - { setname: gdm,                      name: [gdm-plymouth,gdm-prime], addflavor: true }
 - { setname: gdm,                      namepat: "gdm[0-9.-]+" }
+- { setname: gdm,                      name: libgdm, addflavor: true }
 - { setname: gdm,                      name: gdm-old }
 - { setname: gdnsd,                    name: [gdnsd2,gdnsd3] }
 - { setname: gdown,                    name: python:$0 }
