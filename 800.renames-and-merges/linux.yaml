@@ -16,6 +16,18 @@
     - linux-stable
 
 - setname: linux
+  addflavor: headers
+  name:
+    - linux-api-headers
+    - linux-lts-api-headers
+    - linux-header
+    - linux-headers
+    - linux-lts-headers
+    - kernel-headers
+    - kernel-libc-headers
+    - kernel-userspace-headers
+
+- setname: linux
   addflavor: true
   name:
     - bpftools
@@ -27,9 +39,7 @@
     - kernel-default
     - kernel-default-base
     - kernel-docs
-    - kernel-headers
     - kernel-kvmsmall
-    - kernel-libc-headers
     - kernel-linus
     - kernel-pae
     - kernel-release
@@ -37,15 +47,10 @@
     - kernel-source
     - kernel-syms
     - kernel-tools
-    - kernel-userspace-headers
     - kernel-vanilla
-    - linux-api-headers
     - linux-desktop
     - linux-docs
     - linux-edge
-    - linux-header
-    - linux-headers
-    - linux-lts-api-headers
     - linux-mainline
     - linux-manual
     - linux-perf
