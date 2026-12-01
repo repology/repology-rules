@@ -303,6 +303,7 @@
 - { addflag: misnamed, name: public-suffix }
 - { addflag: misnamed, name: py-ubjson } # python module
 - { addflag: misnamed, name: py3dns } # python module
+- { addflag: misnamed, name: py3exiv2 } # python module
 - { addflag: misnamed, name: pyasyncore } # python module
 - { addflag: misnamed, name: pycollada } # python module
 - { addflag: misnamed, name: pycrypto, vulnerable: true } # python module, has CVE
@@ -439,6 +440,7 @@
 - { addflag: misnamed, name: python:exconsole } # python-exconsole
 - { addflag: misnamed, name: python:execjs } # pyexecjs
 - { addflag: misnamed, name: python:exif,    wwwpart: exif-py }
+- { addflag: misnamed, name: python:exiv2, wwwpart: py3exiv2 } # py3exiv2
 - { addflag: misnamed, name: python:fakefs } # pyfakefs
 - { addflag: misnamed, name: python:flakes } # pyflakes
 - { addflag: misnamed, name: python:fontconfig, wwwpart: python-fontconfig } # python-fontconfig
@@ -589,7 +591,7 @@
 - { addflag: misnamed, name: python:publicsuffix-list }
 - { addflag: misnamed, name: python:pubsub, noruleset: pypi } # pypubsub
 - { addflag: misnamed, name: python:pugjs } # pypugjs
-- { addflag: misnamed, name: python:pydns, wwwpart: py3dns }
+- { addflag: misnamed, name: python:pydns, wwwpart: py3dns } # py3dns
 - { addflag: misnamed, name: python:pyhimitsu } # py-himitsu
 - { addflag: misnamed, name: python:python-application, wwwpart: python3-application }
 - { addflag: misnamed, name: python:python-bidi, wwwpart: bidict }
