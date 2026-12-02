@@ -310,7 +310,7 @@
 - { setname: mixxx,                    name: [mixxx-unstable,mixxx-beta], weak_devel: true, nolegacy: true }
 - { setname: mixxx,                    name: mixxx-qt5, addflavor: true }
 - { setname: mkcert,                   name: go:$0, addflavor: true }
-- { setname: mkl,                      name: intel-mkl }
+- { setname: mkl,                      name: [intel-mkl, intel-oneapi-mkl] }
 - { setname: mksh,                     name: mksh-static, addflavor: true }
 - { setname: mlc,                      name: [rust:mlc, markuplinkchecker] } # split in 850
 - { setname: mldonkey,                 name: [mldonkey-core,mldonkey-gui,mldonkey-ed2kad-daemon], addflavor: true }
