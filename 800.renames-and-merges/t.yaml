@@ -254,6 +254,9 @@
 - { setname: toxcore,                  name: [toxcore-legacy,toxcore-toktok] }
 - { setname: toxcore,                  name: [toxcore-static1,toxcore-static2], addflavor: static }
 - { setname: toxcore,                  name: [c-toxcore,libtoxcore,tox-libtoxcore,toxcore-c] } # there's some discrepancy between https://github.com/TokTok/c-toxcore and https://github.com/irungentoo/toxcore, but only the former has releases
+- { setname: tp-smapi,                 name: [dkms-tp-smapi, tp-smapi-lts, tp-smapi-dkms, tp-smapi-module] }
+- { setname: tp-smapi,                 name: tp-smapi64, addflavor: true }
+- { setname: tp-smapi,                 name: tp-smapi-next, weak_devel: true, nolegacy: true }
 - { setname: tpm2-tools,               name: tpm2.0-tools, disposable: true } # past upstream naming fluctiations
 - { setname: trac,                     name: trac-devel, weak_devel: true, nolegacy: true }
 - { setname: trac,                     name: [trac10, "python:trac"] }
