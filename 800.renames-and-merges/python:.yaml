@@ -132,17 +132,8 @@
 - { setname: python:prompt-toolkit,    name: [prompt-toolkit,prompt-toolkit1] }
 - { setname: python:protobuf,          name: protobuf-python }
 - { setname: python:pwntools,          name: pwntools }
-- { setname: python:py-bcrypt,         name: py-bcrypt }
 - { setname: python:py-cpuinfo,        name: python:cpuinfo }
 - { setname: python:py-cpuinfo,        name: py-cpuinfo }
-- { setname: python:py-jack,           name: pyjack }
-- { setname: python:py7zr,             name: py7zr } # has CVE
-- { setname: python:pyalsaaudio,       name: python:alsaaudio } # use pypi name!
-- { setname: python:pyalsaaudio,       name: pyalsaaudio }
-- { setname: python:pyaudio,           name: python:python-pyaudio }
-- { setname: python:pyaudio,           name: pyaudio }
-- { setname: python:pyavm,             name: pyavm }
-- { setname: python:pyaxmlparser,      name: pyaxmlparser }
 - { setname: python:pybind11,          name: pybind11 }
 - { setname: python:pybtex,            name: pybtex }
 - { setname: python:pybtex-docutils,   name: pybtex-docutils }
@@ -157,11 +148,9 @@
 - { setname: python:pyfxa,             name: python:fxa }
 - { setname: python:pygame,            name: [pygame,python:game] }
 - { setname: python:pygame-sdl2,       name: [pygame-sdl2,python:game-sdl2] }
-- { setname: python:pygeoip,           name: pygeoip }
 - { setname: python:pygobject,         name: [pygobject3-common,pygobject3-python3,pygobject3,pygobject2,pygobject,pygobject-2,pygobject-3,pygobject-gtk3,python:pygobject-2,py3gobject,python3-gobject,python:gobject,python:gobject2,python:gobject3,python:gobject-compat,py-gobject-shared,py-gobject3-common,python:pygobject2,python:pygobject3,pygobject37] }
 - { setname: python:pygobject,         name: pygobject-devel, weak_devel: true, nolegacy: true }
 - { setname: python:pygobject,         name: [python:pygobject-base, python:pygobject-cairo], addflavor: true }
-- { setname: python:pygpgme,           name: pygpgme }
 - { setname: python:pygraphviz,        name: pygraphviz }
 - { setname: python:pygtk,             name: [python:gtk,python:gtk2,python:pygtk,python:pygtk2,pygtk,pygtk2,pygtk2.0] }
 - { setname: python:pygtkspellcheck,   name: python:gtkspellcheck }
@@ -206,7 +195,6 @@
 - { setname: python:pyviennacl,        name: pyviennacl }
 - { setname: python:pywebkitgtk,       name: [python:webkitgtk,pywebkitgtk] }
 - { setname: python:pywps,             name: pywps } # has CVE
-- { setname: python:pyxdg,             name: pyxdg } # has CVE
 - { setname: python:qt.py,             name: python:qt-py }
 - { setname: python:quart,             name: quart } # has CVE
 - { setname: python:rabbyt,            name: rabbyt }
@@ -314,6 +302,7 @@
 - { setname: python:jaraco.util,       name: python:jaraco-util }
 - { setname: python:psycopg2,          name: python:psycopg2-binary, addflavor: binary }
 - { setname: python:psycopg2,          name: python:psycopg2.6, outdated: true }
+- { setname: python:py7zr,             name: py7zr } # contains cli utility
 - { setname: python:pycodestyle,       name: pycodestyle } # contains cli utility
 - { setname: python:pydocstyle,        name: pydocstyle } # contains cli utility
 - { setname: python:pyglet,            name: python:pyglet1 }

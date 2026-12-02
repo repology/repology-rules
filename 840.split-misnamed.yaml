@@ -7,12 +7,16 @@
 - { addflag: misnamed, name: aiohttp-jinja2 } # python module
 - { addflag: misnamed, name: aiopg } # python module
 - { addflag: misnamed, name: aiozmq } # python module
+- { addflag: misnamed, name: albatross, ver: "1.36", disposable: true } # python module
+- { addflag: misnamed, name: alembic, wwwpart: [zzzeek,pypi,sqlalchemy] } # python module
 - { addflag: misnamed, name: ant-dracula-theme } # same as dracula-theme + obsolete prefix
 - { addflag: misnamed, name: asc, wwwpart: app-store }
 - { addflag: misnamed, name: asccli, wwwpart: asc-cli }
+- { addflag: misnamed, name: ash, wwwpart: dash }
 - { addflag: misnamed, name: astunparse } # python module
 - { addflag: misnamed, name: attrs } # python module
 - { addflag: misnamed, name: backports-abc } # python module
+- { addflag: misnamed, name: bcrypt, wwwpart: pyca } # pyton module
 - { addflag: misnamed, name: beanshell, wwwpart: beanshell2 }
 - { addflag: misnamed, name: beautifulsoup } # python module
 - { addflag: misnamed, name: beautifulsoup3 } # python module, also no such name
@@ -23,6 +27,7 @@
 - { addflag: misnamed, name: cairosvg, vulnerable: true } # python module, has CVE
 - { addflag: misnamed, name: cartopy } # python module
 - { addflag: misnamed, name: chaos,          wwwpart: chaos-client }
+- { addflag: misnamed, name: chardet } # python module
 - { addflag: misnamed, name: cherrypy } # python module
 - { addflag: misnamed, name: cherrypy3 } # python module (also named cherrypy)
 - { addflag: misnamed, name: colorama } # python module
@@ -149,6 +154,7 @@
 - { addflag: misnamed, name: dnspython3 } # python module
 - { addflag: misnamed, name: docker-engine } # moby
 - { addflag: misnamed, name: docopt } # either docopt.cpp or python:docopt
+- { addflag: misnamed, name: dosbox, wwwpart: dosbox-x } # dosbox-x
 - { addflag: misnamed, name: dracula-theme } # unspecific (there are hundreds of dracula themes for different software https://github.com/dracula/)
 - { addflag: misnamed, name: drbd, verge: "9.5.0" } # drbd-utils
 - { addflag: misnamed, name: exo, wwwpart: exoscale } # exoscale-cli
@@ -228,6 +234,7 @@
 - { addflag: misnamed, name: github-copilot-cli, wwwpart: githubnext }
 - { addflag: misnamed, name: gitpython } # python module
 - { addflag: misnamed, name: glm,            wwwpart: xqsit94 }
+- { addflag: misnamed, name: gpgmepy } # python module
 - { addflag: misnamed, name: haskell:bin,    wwwpart: haskell.org/ghc/ }
 - { addflag: misnamed, name: httpx, wwwpart: python-httpx } # python module
 - { addflag: misnamed, name: input-utils,    wwwpart: linuxconsoletools }
@@ -244,8 +251,10 @@
 - { addflag: misnamed, name: libart-lgpl,    wwwpart: trinity }
 - { addflag: misnamed, name: libfdk } # libfdk-aac
 - { addflag: misnamed, name: libkexiv6 } # libkexiv2
-- { addflag: misnamed, name: librouteros,    ruleset: debuntu } # python module, not a library
+- { addflag: misnamed, name: librouteros,    nowww: true } # python module
+- { addflag: misnamed, name: librouteros,    wwwpart: luqasz } # python module
 - { addflag: misnamed, name: libshell,       wwwpart: ksh }
+- { addflag: misnamed, name: libsignon-glib, wwwpart: libgsignon } # libgsignon-glib
 - { addflag: misnamed, name: libusb,         wwwpart: [configobj, python-libusb1] } # pisi
 - { addflag: misnamed, name: luajit,         wwwpart: [openresty, moonjit] }
 - { addflag: misnamed, name: lxc,            wwwpart: lxd }
@@ -308,7 +317,11 @@
 - { addflag: misnamed, name: py-ubjson } # python module
 - { addflag: misnamed, name: py3dns } # python module
 - { addflag: misnamed, name: py3exiv2 } # python module
+- { addflag: misnamed, name: pyalsaaudio } # python module
 - { addflag: misnamed, name: pyasyncore } # python module
+- { addflag: misnamed, name: pyaudio } # python module
+- { addflag: misnamed, name: pyavm } # python module
+- { addflag: misnamed, name: pyaxmlparser } # python module
 - { addflag: misnamed, name: pycollada } # python module
 - { addflag: misnamed, name: pycrypto, vulnerable: true } # python module, has CVE
 - { addflag: misnamed, name: pycryptodome, vulnerable: true } # python module, has CVE
@@ -323,7 +336,9 @@
 - { addflag: misnamed, name: pyfiglet } # python module
 - { addflag: misnamed, name: pyfltk } # python module
 - { addflag: misnamed, name: pygdbmi } # python module
+- { addflag: misnamed, name: pygeoip } # python module
 - { addflag: misnamed, name: pyglet } # python module
+- { addflag: misnamed, name: pygpgme } # python module
 - { addflag: misnamed, name: pyinotify } # python module
 - { addflag: misnamed, name: pykwalify } # python module
 - { addflag: misnamed, name: pymongo, vulnerable: true } # python module, has CVE
@@ -368,12 +383,14 @@
 - { addflag: misnamed, name: python:afl }
 - { addflag: misnamed, name: python:algorithm-munkres } # munkres
 - { addflag: misnamed, name: python:alpm } # python-alpm, pyalpm
+- { addflag: misnamed, name: python:alsaaudio } # pyalsaaudio
 - { addflag: misnamed, name: python:appstream } # either py-appstream, python-appstream, or appstream-python
 - { addflag: misnamed, name: python:argocomplete }
 - { addflag: misnamed, name: python:asn1, wwwpart: pyasn1 }
 - { addflag: misnamed, name: python:asn1-modules } # pyasn1-modules
 - { addflag: misnamed, name: python:asyncore } # pyasyncore
 - { addflag: misnamed, name: python:asynctools, wwwpart: pypi.org/project/python-asynctools }
+- { addflag: misnamed, name: python:audio, noruleset: pypi } # pyaudio
 - { addflag: misnamed, name: python:augeas } # python-augeas
 - { addflag: misnamed, name: python:barbicanclient }
 - { addflag: misnamed, name: python:beconde-py } # bencode.py
@@ -462,6 +479,7 @@
 - { addflag: misnamed, name: python:gbinder-python }
 - { addflag: misnamed, name: python:geofilter } # pygeofilter
 - { addflag: misnamed, name: python:geoif } # pygeoif
+- { addflag: misnamed, name: python:geoip2-python } # geoip2
 - { addflag: misnamed, name: python:gettext }
 - { addflag: misnamed, name: python:gflags }
 - { addflag: misnamed, name: python:ghmi } # pyghmi
@@ -471,6 +489,7 @@
 - { addflag: misnamed, name: python:glanceclient }
 - { addflag: misnamed, name: python:gmpy, verge: "2" } # gmpy2
 - { addflag: misnamed, name: python:gnssutils } # pygnssutils
+- { addflag: misnamed, name: python:gnupg, releq: "0" } # python-gnupg
 - { addflag: misnamed, name: python:googlesearch } # googlesearch-python, google
 - { addflag: misnamed, name: python:gvm }
 - { addflag: misnamed, name: python:hamcrest } # pyhamcrest
@@ -527,6 +546,7 @@
 - { addflag: misnamed, name: python:manilaclient }
 - { addflag: misnamed, name: python:markdown-it } # markdown-it-py
 - { addflag: misnamed, name: python:markdown-math }
+- { addflag: misnamed, name: python:markdown2, wwwpat: ".*pypi/Markdown" } # markdown
 - { addflag: misnamed, name: python:masakariclient } # python-masakariclient
 - { addflag: misnamed, name: python:mbedtls }
 - { addflag: misnamed, name: python:mdown-extensions } # pymdown-extensions
@@ -594,6 +614,7 @@
 - { addflag: misnamed, name: python:postgresql } # py-postgresql, pygresql
 - { addflag: misnamed, name: python:potr }
 - { addflag: misnamed, name: python:pptx }
+- { addflag: misnamed, name: python:progressbar, wwwpart: wolph } # progressbar2
 - { addflag: misnamed, name: python:proj, wwwpart: pyproj } # pyproj
 - { addflag: misnamed, name: python:project-api } # pyproject-api
 - { addflag: misnamed, name: python:project-metadata } # pyproject-metadata
@@ -754,8 +775,12 @@
 - { addflag: misnamed, name: python:wbem } # pywbem
 - { addflag: misnamed, name: python:webpy } # web.py
 - { addflag: misnamed, name: python:webvtt } # webvtt-py
+- { addflag: misnamed, name: python:wifi, wwwpart: [python-wifi,pythonwifi] } # python-wifi
+- { addflag: misnamed, name: python:wifi, nowww: true } # python-wifi
 - { addflag: misnamed, name: python:winrm } # pywinrm
 - { addflag: misnamed, name: python:xbe } # pyxbe
+- { addflag: misnamed, name: python:xdg, wwwpart: [pyxdg,freedesktop], vulnerable: true } # pyxdg, has CVE
+- { addflag: misnamed, name: python:xdg, releq: "0", vulnerable: true } # pyxdg, has CVE
 - { addflag: misnamed, name: python:xml } # pyxml
 - { addflag: misnamed, name: python:xmp-toolkit }
 - { addflag: misnamed, name: python:xmpp } # pyxmpp or xmpppy
@@ -772,10 +797,12 @@
 - { addflag: misnamed, name: python:zopetesting }
 - { addflag: misnamed, name: python:zopetestrunner }
 - { addflag: misnamed, name: python:zunclient }
+- { addflag: misnamed, name: pyxdg, vulnerable: true } # python module, has CVE
 - { addflag: misnamed, name: pyyaml, vulnerable: true } # python module, has CVE
 - { addflag: misnamed, name: qrc,            wwwpart: trikko }
 - { addflag: misnamed, name: r:air,          wwwpart: posit-dev }
 - { addflag: misnamed, name: rapidfuzz } # aither an unprefixed python module, or misnamed rapidfuzz-cpp
+- { addflag: misnamed, name: rdate, wwwpart: openrdate } # openrdate
 - { addflag: misnamed, name: requests }
 - { addflag: misnamed, name: rott,           wwwpart: fabiangreffrath }
 - { addflag: misnamed, name: ruamel-yaml } # python module
@@ -791,11 +818,15 @@
 - { addflag: misnamed, name: snmp, wwwpart: net-snmp }
 - { addflag: misnamed, name: tetra, wwwpart: tetragon }
 - { addflag: misnamed, name: tor, wwwpart: torbrowser }
+- { addflag: misnamed, name: unclutter, wwwpart: xfixes }
 - { addflag: misnamed, name: varnish, wwwpart: vinyl }
 - { addflag: misnamed, name: voluptuous } # python module
 - { addflag: misnamed, name: werkzeug, vulnerable: true } # python module, has CVE
 - { addflag: misnamed, name: wine, wwwpart: altlinux }
 - { addflag: misnamed, name: xcb-util-renderutils } # ...-renderutil
+- { addflag: misnamed, name: xdrv:voodoo, ruleset: solus } # xdrv:tdfx
+- { addflag: misnamed, name: xfce4-volumed, wwwpart: pulse } # xfce4-volumed-pulse
+- { addflag: misnamed, name: xfce4-volumed, verge: "0.2.0" } # xfce4-volumed-pulse
 - { addflag: misnamed, name: xorg-autoconf }
 - { addflag: misnamed, name: xorg-xcb-util-error }  # ...-errors
 - { addflag: misnamed, name: xosview, verge: "2" } # xosview2

@@ -7,18 +7,14 @@
 # TODO: Convert these to misnamed
 #
 
-- { setname: 1password-cli,            name: 1password, wwwpart: command-line }
 - { setname: alsa-utils,               name: alsa-tools, ruleset: pclinuxos }
-- { setname: bmpx,                     name: bmp, wwwpart: bmpx }
 - { setname: cgoban-java,              name: cgoban, wwwpart: gokgs }
 - { setname: concourse-fly,            name: fly, wwwpart: concourse } # XXX: problem
 - { setname: coturn,                   name: turnserver, wwwpart: coturn }
-- { setname: dash,                     name: ash, ruleset: sisyphus } # XXX: problem
-- { setname: diskdev-cmds,             name: hfsplusutils, wwwpart: apple.com } # T2
-- { setname: dosbox-x,                 name: dosbox, wwwpart: dosbox-x }
 - { setname: dtorrent,                 name: ctorrent, ruleset: [sisyphus, pld] }
 - { setname: dtorrent,                 name: ctorrent, verpat: ".*dnh.*" }
 - { setname: dtorrent,                 name: ctorrent, wwwpart: [dtorrent,dholmes] }
+- { setname: diskdev-cmds,             name: hfsplusutils, wwwpart: apple.com } # T2
 - { setname: eclipse-mat,              name: mat, wwwpart: eclipse } # XXX: problem
 - { setname: file,                     name: python:magic, ruleset: freebsd }
 - { setname: galera,                   name: mariadb-galera, ruleset: nix }
@@ -29,11 +25,7 @@
 - { setname: google-authenticator-libpam, name: google-authenticator, wwwpart: google-authenticator-libpam }
 - { setname: gsignon-glib,             name: signon-glib, wwwpart: libgsignon }
 - { setname: htcondor,                 name: condor, wwwpart: research.cs.wisc.edu }
-- { setname: intel-vaapi-driver,       name: libva-intel-driver-hybrid, verge: "2.1.0" } # hybrid is up to 1.0.2
 - { setname: jigit,                    name: libjte, ruleset: slitaz } # seems it was a separate package up to ver 4.10
-- { setname: keepassxc,                name: keepassx, ruleset: solus } # XXX: problem!
-- { setname: libgsignon-glib,          name: libsignon-glib, wwwpart: libgsignon }
-- { setname: lrs-lang,                 name: lrs, wwwpart: lrs-lang }
 - { setname: lzma,                     name: lzlib, wwwpart: [sevenzip,lzma] }
 - { setname: maildrop,                 name: courier, wwwpart: maildrop, ruleset: openbsd } #    \  order
 - { setname: courier-imap,             name: courier, wwwpart: courier-mta, ruleset: openbsd } # /  matters
@@ -42,42 +34,18 @@
 - { setname: mpc-hc-clsid2,            name: mpc-hc, wwwpart: clsid2 }
 - { setname: mysql-connector-c,        name: libmysqlclient, ruleset: haikuports } # not really libmysqlclient from mysql
 - { setname: opencascade-oce,          name: opencascade, wwwpart: tpaviot }
-- { setname: openrdate,                name: rdate, wwwpart: openrdate }
 - { setname: ovh-ttyrec,               name: ttyrec, wwwpart: ovh-ttyrec, outdated: true }
 - { setname: perl:html-formatter,      name: perl:html-format } # XXX: problem
 - { setname: perl:timedate,            name: perl:time-date, wwwpart: timedate } # T2
 - { setname: perl:xml-libxml,          name: perl:libxml, ruleset: t2 } # T2
 - { setname: puppet-agent,             name: puppet, ruleset: scoop }
 - { setname: pyrad,                    name: python:pyrad, wwwpart: dereneaton.com }
-- { setname: python:albatross,         name: albatross, ver: "1.36" } # old debian and ubuntu weirdnes
-- { setname: python:alembic,           name: alembic, wwwpart: [zzzeek,pypi,sqlalchemy] }
-- { setname: python:bcrypt,            name: bcrypt, ruleset: openwrt }
-- { setname: python:bcrypt,            name: bcrypt, wwwpart: pyca }
-- { setname: python:geoip,             name: python:pygeoip, ruleset: aosc } # as per PyPi
 - { setname: python:html2text,         name: html2text, category: python } # XXX: problem (slackbuilds)
-- { setname: python:librouteros,       name: librouteros, wwwpart: luqasz }
-- { setname: python:markdown,          name: markdown, wwwpart: pypi }
-- { setname: python:markdown,          name: python:markdown2, ruleset: parabola }
-- { setname: python:progress,          name: progress, wwwpart: verigak }
-- { setname: python:progressbar2,      name: python:progressbar, wwwpart: wolph }
-- { setname: python:py-bcrypt,         name: python:bcrypt, wwwpart: py-bcrypt }
-- { setname: python:pyaudio,           name: python:audio, verpat: "0\\.2\\..*" }
-- { setname: python:pygeoip,           name: python:geoip, ruleset: alpine } # as per PyPi
-- { setname: python:pygpgme,           name: python:gpgme, ruleset: pclinuxos }
-- { setname: python:pygpgme,           name: python:gpgme, wwwpart: pygpgme }
 - { setname: python:pypdf2,            name: python:pypdf, wwwpart: pypdf2 }
-- { setname: python:pyproj,            name: python:proj, verpat: "1\\.9\\..*" } # as per PyPi
 - { setname: python:pyqt5-sip,         name: python:sip-pyqt5, verge: "12.7.1" } # void
 - { setname: python:pyqt5-sip,         name: python:sip-qt5, verge: "12.7.1" }
 - { setname: python:python-ctags3,     name: python:python-ctags, wwwpart: python-ctags3 }
-- { setname: python:python-gnupg,      name: python:gnupg, verlt: "1" }
-- { setname: python:python-gnupg,      name: python:gnupg, wwwpart: [gnupg.readthedocs.io,pythonhosted.org/python-gnupg,vinay.sajip/python-gnupg] }
 - { setname: python:python-nss,        name: python:nss, wwwpart: [security/python-nss,pki/python-nss,pypi.org/project/python-nss,Python_binding_for_NSS] } # XXX: problem
-- { setname: python:python-wifi,       name: python:wifi, ruleset: [pclinuxos] }
-- { setname: python:python-wifi,       name: python:wifi, wwwpart: [python-wifi,pythonwifi] }
-- { setname: python:pyxdg,             name: python:xdg, verpat: "0\\..*" } # XXX: problem
-- { setname: python:wxpython,          name: python:wxpython-common, ruleset: freebsd }
-- { setname: python:wxpython28,        name: python:wxpython28-common, ruleset: freebsd }
 - { setname: rdma-core,                name: libibumad, wwwpart: rdma-core, addflavor: true }
 - { setname: ruby,                     name: ruby:gdbm, verge: "2.3" } # *BSD: part of ruby, not "gdbm" rubygem
 - { setname: ruby:facter,              name: facter, wwwpart: facter-ng }
@@ -88,19 +56,13 @@
 - { setname: scantailor-advanced,      name: scantailor, verge: "1" }
 - { setname: smpeg2,                   name: smpeg, verpat: "2.*" }
 - { setname: ucl,                      name: [libucl,libucl1], wwwpart: oberhumer }
-- {                                    name: unclutter, sourceforge: unclutter, addflag: plain_unclutter }
-- {                                    name: unclutter, verpat: "(0\\.)?8(-[0-9]+)?", addflag: plain_unclutter }
-- {                                    name: unclutter, wwwpart: debian, addflag: plain_unclutter }
-- { setname: unclutter-xfixes,         name: unclutter, noflag: plain_unclutter } # see #269; XXX: problem
 - { setname: wine-staging-nine,        name: wine-nine, wwwpart: winehq }
-- { setname: xdrv:tdfx,                name: xdrv:voodoo, ruleset: solus } # XXX: problem!
-- { setname: xfce4-volumed-pulse,      name: xfce4-volumed, verge: "0.2.0" } # fedora, ubuntu, mx, mint
-- { setname: xfwm4,                    name: xfwm4-themes, ruleset: slitaz } # seems it was a separate package up to ver 4.10
 - { setname: xtrlock-pam,              name: xtrlock, wwwpart: xtrlock-pam }
 
 - { addflag: misnamed, name: boost-build,    relge: "2" } # same code, boostorg/build (boost versioning, 1.91) vs. bfgroup/b2 (own versioning, 5.5.1); boost build versioned as b2 is incorrect
 - { addflag: misnamed, name: libqrtr,        wwwpart: libqrtr-glib }
 - { addflag: misnamed, name: libsdl2_net,    verge: "3" }
+- { addflag: misnamed, name: lrs,            wwwpart: lrs-lang } # lrs-lang (needs to be before lrs->lrslib merge; TODO: split lrs instead)
 
 - flag: misnamed
   addflag: misnamed_once
