@@ -235,9 +235,11 @@
 # otherwise worldforge library, now part of worldforge
 - { name: mercator, addflag: unclassified }
 
-- { name: mercury, wwwpart: [mercurylang,Mercury-Language], setname: mercury-lang }
-- { name: mercury, wwwpart: [Alex313031, thorium.rocks], setname: mercury-firefox }
-- { name: mercury, wwwpart: mercury-hpc, setname: mercury-tpc-framework }
+- { name: mercury, wwwpart: [mercurylang,Mercury-Language], setname: $0-lang }
+- { name: mercury, wwwpart: [Alex313031, thorium.rocks], vulnerable: true }
+- { name: mercury, wwwpart: mercury-hpc, setname: $0-rpc-framework }
+- { name: mercury, wwwpart: Rhizomatica, setname: $0-modem }
+- { name: mercury, wwwpart: cisco, setname: $0-network-metadata }
 - { name: mercury, addflag: unclassified }
 
 - { name: merlin, wwwpart: op5, setname: merlin-op5 }
