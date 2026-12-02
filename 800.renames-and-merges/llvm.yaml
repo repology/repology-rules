@@ -9,6 +9,7 @@
 - { setname: llvm, namepat: "llvm-toolset-[0-9.-]+-([a-z-]+)", addflavor: $1 }
 - { setname: llvm, name: llvm-stable }
 - { setname: llvm, name: llvm-rc, weak_devel: true }
+- { setname: llvm, name: llvm-project }
 
 - { setname: llvm, name: [clang+llvm-binaries], addflavor: true }
 - { setname: llvm, name: [llvm-bolt, llvm-bolt15], addflavor: bolt }
