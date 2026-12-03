@@ -59,6 +59,7 @@
 - { name: okteta,                                                    ruleset: openmandriva, untrusted: true } # accused of fake 0.26.60
 - { name: okular,                      verpat: "[0-9]+\\.[0-9]+\\.[89][0-9]+",             devel: true }
 - { name: ollydbg,                     verpat: "[0-9]{3}.*",                               incorrect: true } # it's 1.10, 2.0, 2.01g
+- { name: olympus,                     verpat: "[0-9]{4,}",                                incorrect: true } # Azure build ids (aur, homebrew casks); official scheme is YY.MM.DD.NN
 - { name: omega-rpg,                   releq: "0.90",                                      devel: true } # not sure how wide should the coverage be
 - { name: onboard,                     ver: "1.4.1.12",              ruleset: debuntu,     incorrect: true } # deepin
 - { name: onboard,                                                   ruleset: debuntu,     untrusted: true } # accused of fake 1.4.1.4
