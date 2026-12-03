@@ -201,7 +201,7 @@
 - { setname: tldr++,                   name: tldr-plusplus }
 - { setname: tldr-c-client,            name: tldr-cpp-client } # former name
 - { setname: tldr-python-client,       name: python:tldr }
-- { setname: tlp,                      name: tlp-pmu, addflavor: true }
+- { setname: tlp,                      name: [tlp-pmu, tlp-pd, tlp-rdw, tlp-ppd], addflavor: true }
 - { setname: tlrc,                     name: rust:$0 }
 - { setname: tls-map,                  name: ruby:$0 }
 - { setname: tmaze,                    name: rust:$0 }
