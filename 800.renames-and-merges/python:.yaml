@@ -77,8 +77,6 @@
 - { setname: python:lektor,            name: lektor }
 - { setname: python:levenshtein,       name: python:python-levenshtein, outdated: true } # python-levenstein renamed to levenstein; XXX: problem
 - { setname: python:lhafile,           name: python:python-lhafile }
-- { setname: python:libvirt-python,    name: [python:libvirt, libvirt-python ] }
-- { setname: python:libvirt-python,    name: [libvirt-python2, libvirt-python3], addflavor: true }
 - { setname: python:logzero,           name: logzero }
 - { setname: python:lxml,              name: lxml } # has CVE
 - { setname: python:m2crypto,          name: m2crypto }
