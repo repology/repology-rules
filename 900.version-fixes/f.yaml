@@ -299,6 +299,9 @@
 - { name: foobillard++,                ver: "3.42",                                        setver: $0beta }
 - { name: foomatic,                    verpat: ".*20[0-9]{6}",                             snapshot: true } # aosc snapshot
 - { name: foomatic-db,                                                                     noscheme: true }
+- { name: foomatic-db,                 verge: "2000-00-00", verle: "2026-12-08",           noscheme: false, outdated: true, maintenance: true }
+- { name: foomatic-db,                 verge: "20000000", verle: "20261208",               noscheme: false, outdated: true, maintenance: true }
+- { name: foomatic-db,                 verpat: ".*20(1[0-9]|2[012345]).*",                 noscheme: false, outdated: true, maintenance: true }
 - { name: foomatic-db-engine,          verpat: ".*20[0-9]{6}",                             ignore: true }
 - { name: foomatic-db-nonfree,                                                             noscheme: true }
 - { name: forecast,                    verlt: "0.5.1",                                     sink: true, disposable: true } # there's 0.5.1
