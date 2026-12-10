@@ -315,6 +315,10 @@
 # also unprefixed python:click
 - { name: click, addflag: unclassified }
 
+- { name: clicklack, wwwpart: proycon, setname: $0-haptic-feedback }
+- { name: clicklack, wwwpart: openclaw, setname: $0-chat }
+- { name: clicklack, addflag: unclassified }
+
 - { name: clink, wwwpart: [mridgers,chrisant996], setname: clink-cmd }
 - { name: clink, wwwpart: [free-electrons,bootlin.com], setname: clink-symlink }
 - { name: clink, wwwpart: Lurk, setname: clink-url-cleaner }
