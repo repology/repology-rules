@@ -386,6 +386,7 @@
 - { name: protobuf,                                                  ruleset: funtoo,      untrusted: true } # accused of fake 3.20.0
 - { name: protobuf,                    ver: "30.3",                  ruleset: baulk,       incorrect: true }
 - { name: protobuf,                                                  ruleset: baulk,       untrusted: true } # accused of fake 30.3
+- { name: protobuf,                    verpat: "[0-9]+\\.([0-9]+\\.[0-9]+)",               setver: $1 } # designed by google crackpots: https://protobuf.dev/support/version-support/#numbering
 - { name: protoc-gen-go-grpc,                                                              noscheme: true } # version messup between repository tags and cmd/protoc-gen-go-grpc own version
 - { name: proton-mail,                 ver: "1.1.2",                 ruleset: homebrew_casks, incorrect: true }
 - { name: proton-mail,                                               ruleset: homebrew_casks, untrusted: true } # accused of fake 1.1.2
