@@ -321,6 +321,8 @@
 - { setname: tvision,                  name: [librhtv, rhtvision] }
 - { setname: tvnamer,                  name: python:$0 }
 - { setname: twaindsm,                 name: twain-dsm }
+- { setname: twilightmc,               name: [twilightmc-bolide, twilightmc-star], weak_devel: true, nolegacy: true }
+- { setname: twilightmc,               name: twilightmc-snapshot, rolling: true }
 - { setname: twine,                    name: [python:$0, twine-pypi] }
 - { setname: twinejs,                  name: twinejs-standalone, addflavor: true }
 - { setname: twinkle,                  name: twinkle-qt5, addflavor: true }
