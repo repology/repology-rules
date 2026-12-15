@@ -75,6 +75,8 @@
 - { name: templates-parser,            verpat: ".*w",                                      devel: true }
 - { name: tenacity,                    ver: "2.4.2",                                       incorrect: true }
 - { name: tenacity,                                                  ruleset: alpine,      untrusted: true } # accused of fake 2.4.2
+- { name: tenacity,                    ver: "1.4.a1.332",                                  incorrect: true }
+- { name: tenacity,                                                  ruleset: freebsd,     untrusted: true } # accused of fake 1.4.a1.332
 - { name: tensorpipe,                                                                      noscheme: true }
 - { name: tentakel,                    verpat: "[0-9]+",                                   incorrect: true } # openbsd
 - { name: tepl,                        verpat: ".*99.*",                                   devel: true } # assumed
