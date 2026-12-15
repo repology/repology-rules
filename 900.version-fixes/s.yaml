@@ -152,6 +152,8 @@
 - { name: sgt-puzzles,                 verpat: "20[0-9]{6}",                               ignore: false } # unignores chocolatey if it has correct version, it's often the newest
 - { name: sgt-puzzles,                                               ruleset: void,        untrusted: true } # accused of fake 20230909
 - { name: sgt-puzzles,                                               ruleset: homebrew_casks, setver: "20230918", incorrect: true } # pretends to be latest version, upstream macOS binaries no longer updated since version 20230918
+- { name: shader-slang,                ver: "2026.24.2",             ruleset: starkos,     incorrect: true }
+- { name: shader-slang,                                              ruleset: starkos,     untrusted: true } # accused of fake 2026.24.2
 - { name: shaderc,                     verpat: "[0-9a-f]{40}",                             ignore: true } # commit
 - { name: shadowsocks,                 verpat: "20[0-9]{6}",                               ignore: true } # aosc snapshot
 - { name: shairplay,                                                                       noscheme: true }
