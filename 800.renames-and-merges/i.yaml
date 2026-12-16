@@ -85,7 +85,7 @@
 - { setname: insighttoolkit,           name: [python:itk, python:insighttoolkit, python:insighttoolkit4], addflavor: python }
 - { setname: insomnia,                 name: [insomnia-rest-api-client, insomnia-electron, insomnia-designer, inso] } # split in 850
 - { setname: insomnia,                 name: insomnia-dotnet } # split in 850
-- { setname: intel-compute-runtime,    name: [compute-runtime, intel-opencl] }
+- { setname: intel-compute-runtime,    name: [compute-runtime, intel-opencl, intel-compute-runtime-legacy, intel-compute-runtime-legacy1] }
 - { setname: intel-compute-runtime,    name: intel-neo, addflavor: neo }
 - { setname: intel-compute-runtime,    namepat: "intel-compute-runtime(-llvm[0-9]+)", addflavor: $1 }
 - { setname: intel-graphics-compiler,  name: [intel-igc, oneapi-igc, intel-graphics-compiler2, intel-graphics-compiler-legacy] }
