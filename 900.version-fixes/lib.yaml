@@ -112,6 +112,8 @@
 - { name: libdwarf,                    verpat: ".+20[0-9]{6}",                             incorrect: true }
 - { name: libelf,                      ver: "0.187",                 ruleset: glaucus,     incorrect: true }
 - { name: libelf,                                                    ruleset: glaucus,     untrusted: true } # accused of fake 0.187
+- { name: libeot,                      verpat: "[0-9]+\\.[0-9]+",                          incorrect: true } # 0.0.4, not 0.04
+- { name: libeot,                      ver: "0.01",                                        sink: true } # 0.01 < 0.0.4
 - { name: libepoxy,                    ver: "1.5.11",                ruleset: openmamba,   incorrect: true }
 - { name: libepoxy,                                                  ruleset: openmamba,   untrusted: true } # accused of fake 1.5.11
 - { name: libevdev,                    verpat: ".*\\.9[0-9]+",                             devel: true } # assumed; https://www.freedesktop.org/software/libevdev/
