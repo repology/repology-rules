@@ -276,6 +276,9 @@
 - { name: ftp, wwwpart: netkit, setname: netkit-ftp }
 - { name: ftp, addflag: unclassified }
 
+# assorted upstreamless abandonware
+- { name: ftpsync, addflag: unclassified }
+
 - { name: fts, wwwpart: musl-fts, setname: musl-fts } # file tree traversal for musl
 - { name: fts, wwwpart: gonicus, setname: "fusefs:fts" } # fuse TFTP supplicant
 # otherwise fts3, "File Transfer Service V3"
