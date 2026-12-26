@@ -216,6 +216,10 @@
 - { setname: "perl:$0", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], category: [perlPackages, perl5Packages], ruleset: nix_name } # TODO: Flavor from category
 - { setname: "perl:$0", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], category: dev-perl, ruleset: [gentoo,exherbo,haikuports] }
 - { setname: "perl:$0", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], category: perl-core, ruleset: [gentoo,exherbo] }
+- { setname: "perl:$1", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], category: perl, namepat: "(cairo|glib|gtk2|pango)-perl", ruleset: lunar }
+- { setname: "perl:tk", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], category: perl, name: perl-tk, ruleset: lunar }
+- { setname: "perl:cgi", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], category: perl, name: cgi.pm, ruleset: lunar }
+- { setname: "perl:$0", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], category: perl, ruleset: lunar }
 - { setname: "perl:$1", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], namepat: "(.*)-pm([0-9]{4})?", ruleset: fink, addflavor: $2 }
 - { setname: "perl:$0", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], category: Development/Perl, ruleset: openindiana }
 - { setname: "perl:$1", addflag: wconce, noflag: [wconce,not_wildcard,not_perl], namepat: "(.*)-perl", ruleset: ptxdist }
@@ -254,6 +258,10 @@
 - { setname: "python:$1", addflag: wconce, noflag: [wconce,not_wildcard,not_python], namepat: "python-(.*)", ruleset: [cygwin,debuntu,gobolinux,mageia,ravenports,rudix,slitaz,openwrt,slackware,conda,salix,t2,mer,kiss,chakra,carbs,ataraxia,openmamba,yacp,yiffos,termux,buildroot,chimera,homebrew,msys2_msys2,aerynos,tincan] }
 - { setname: "python:$1", addflag: wconce, noflag: [wconce,not_wildcard,not_python], namepat: "python3?-module-(.*)", ruleset: sisyphus }
 - { setname: "python:$2", addflag: wconce, noflag: [wconce,not_wildcard,not_python], namepat: "python(2)?-(.*)", ruleset: [arch,guix,openmandriva,lunar,msys2_mingw,msys2_clang64,msys2_clangarm64,msys2_ucrt64], addflavor: $1 }
+- { setname: "python:google-auth", addflag: wconce, noflag: [wconce,not_wildcard,not_python], category: python, name: google-auth-library-python, ruleset: lunar }
+- { setname: "python:pyexiv2", addflag: wconce, noflag: [wconce,not_wildcard,not_python], category: python, name: pyexiv, ruleset: lunar }
+- { setname: "python:python-poppler", addflag: wconce, noflag: [wconce,not_wildcard,not_python], category: python, name: pypoppler, ruleset: lunar }
+- { setname: "python:$0", addflag: wconce, noflag: [wconce,not_wildcard,not_python], category: python, wwwpart: [pypi.org/,pypi.python.org/,pythonhosted.org/,tornadoweb.org/,freedesktop.org/wiki/Software/pyxdg], ruleset: lunar }
 - { setname: "python:$2", addflag: wconce, noflag: [wconce,not_wildcard,not_python], namepat: "python(3)?-(.*)", ruleset: [crux,opensuse,rosa,pld,pisi,void,solus,pclinuxos,kwort], addflavor: $1 }
 - { setname: "python:$2", addflag: wconce, noflag: [wconce,not_wildcard,not_python], namepat: "python([0-9](?:\\.[0-9]{1,2})?)?-(.*)", ruleset: aix, addflavor: $1 }
 - { setname: "python:$2", addflag: wconce, noflag: [wconce,not_wildcard,not_python], namepat: "python([23])?-(.*)", ruleset: [slackbuilds], addflavor: $1 }
