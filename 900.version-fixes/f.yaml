@@ -303,6 +303,7 @@
 - { name: foomatic-db,                 verge: "20000000", verlt: "20261208",               noscheme: false, outdated: true, maintenance: true }
 - { name: foomatic-db,                 verpat: ".*20(1[0-9]|2[012345]).*",                 noscheme: false, outdated: true, maintenance: true }
 - { name: foomatic-db-engine,          verpat: ".*20[0-9]{6}",                             ignore: true }
+- { name: foomatic-db-engine,          ver: "4.1.0",                                       devel: true }
 - { name: foomatic-db-nonfree,                                                             noscheme: true }
 - { name: forecast,                    verlt: "0.5.1",                                     sink: true, disposable: true } # there's 0.5.1
 - { name: forecast,                    ver: "0.5.1",                                       rolling: false, disposable: true }
