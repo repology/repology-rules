@@ -95,6 +95,11 @@
 - { name: wise, category: [ Sciences/Biology, science, biology, sci-biology, universe/science ], setname: wise2 }
 - { name: wise, addflag: unclassified }
 
+- { name: witty, wwwpart: witty-terminal, setname: witty-terminal }
+- { name: witty, wwwpart: [webtoolkit,emweb], setname: wt }
+- { name: witty, verpat: "3\\..*", ruleset: debuntu, setname: wt } # old Wt packages
+- { name: witty, addflag: unclassified }
+
 - { name: wlc, wwwpart: weblate, setname: wlc-weblate }
 - { name: wlc, wwwpart: cloudef, setname: wlc-wayland-library }
 - { name: wlc, addflag: unclassified }
