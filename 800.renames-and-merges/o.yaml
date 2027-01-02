@@ -93,9 +93,9 @@
 - { setname: openclaw,                 name: openclaw-cli, addflavor: true }
 - { setname: opencoarrays,             name: open-coarrays }
 - { setname: opencode,                 name: [opencode1, opencode2, opencode-v2] }
-- { setname: opencode,                 name: [opencode-desktop, opencode-desktop-v1, opencode2-desktop], addflavor: desktop }
 - { setname: opencode,                 name: [opencode-cli], addflavor: cli }
 - { setname: opencode,                 name: opencode-beta, weak_devel: true, nolegacy: true }
+- { setname: opencode-desktop,         name: [opencode-desktop-v1, opencode2-desktop] }
 - { setname: opencollada,              name: lib$0 }
 - { setname: opencolorio,              namepat: "(?:lib)?opencolorio[0-9.-]*" }
 - { setname: opencolorio,              name: [$0-tools, $0-qfix, python:$0], addflavor: true }
