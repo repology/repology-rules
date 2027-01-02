@@ -270,6 +270,7 @@
 - { name: tvtwm,                       ver: "11",                                          incorrect: true } # pl11
 - { name: tvtwm,                       verpat: "0\\.?(pl[0-9]+)",                          setver: $1 } # pl11
 - { name: tweak,                       verpat: ".+20[0-9]{6}.*",                           snapshot: true }
+- { name: twilightmc,                  ver: "0.8.0b1",                                     incorrect: true } # old pre-reset version, still reported by vaur
 - { name: twm,                         verpat: "6.*",                                      incorrect: true } # Xorg version used instead of application individual version
 - { name: txt2tags,                    verpat: "20[0-9]{6}",                               incorrect: true }
 - { name: typogrify,                   verpat: "20[0-9]{2}.*",                             incorrect: true }
